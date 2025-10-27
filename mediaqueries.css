@@ -1,0 +1,75 @@
+:root{
+    --primary-color: #d2691e;
+    --secondary: #fbf0e9;
+    --secondary-1: #fed9c2;
+    --black: #141414;
+    --white: #fff;
+    --box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+/* ======Responsive For 991px======= */
+@media (max-width: 991px){
+
+    html{
+        font-size: 55%;
+    }
+
+    .header{
+        padding: 2rem 4rem;
+    }
+
+    section{
+        padding: 3rem 2rem;
+    }
+
+}
+
+/* ======Responsive For 768px======= */
+@media (max-width: 768px){
+
+    #menu-btn{
+        display: inline-block;
+    }
+
+    .header .navbar{
+        position: absolute;
+        top: 110%; right: -110%;
+        width: 30rem;
+        box-shadow: var(--box-shadow);
+        border-radius: .5rem;
+        background: var(--white);
+    }
+
+    .header .navbar.active{
+        right: 2rem;
+        transition: .4s linear;
+    }
+
+    .header .navbar a{
+        font-size: 2rem;
+        margin: 1rem 2.5rem;
+        display: block;
+    }
+
+    .home .content h3{
+        font-size: 3rem;
+    }
+
+    .about .container .about-content{
+        padding-left: 0;
+    }
+
+}
+
+/* ======Responsive For 450px======= */
+@media (max-width: 450px){
+
+    html{
+        font-size: 50%;
+    }
+
+}
