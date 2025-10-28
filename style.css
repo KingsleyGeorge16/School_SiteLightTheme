@@ -348,6 +348,7 @@ section{
 
 .about .container .about-image img{
     width: 80%;
+    border-radius: 10px;
 }
 
 .about .container .about-image .about-img{
@@ -356,6 +357,7 @@ section{
     right: -1rem;
     width: 35rem;
     padding-block: 5rem;
+    border-radius: 10%;
 }
 
 .about .container .about-content{
@@ -403,6 +405,8 @@ section{
 
 .subjects .box-container .box:hover h3,
 .subjects .box-container .box:hover p { color: var(--white); }
+
+.subjects .box-container .box:hover img { transform: scale(1.1); }
 
 .subjects .box-container .box img{
     height: 10rem;
@@ -619,6 +623,10 @@ section{
     position: relative;
 }
 
+.review .slide:hover{
+    box-shadow: 10px 10px 10px var(--primary-color);
+}
+
 .review .slide p{
     font-size: 1.5rem;
     text-align: center;
@@ -635,6 +643,7 @@ section{
 
 .review .slide .wrapper .seperator{
     width: 0.8rem; height: 0.8rem;
+    border-radius: 1px;
     border: .1rem solid var(--primary-color);
     transform: rotate(45deg);
     animation: rotate360 10s linear infinite;
